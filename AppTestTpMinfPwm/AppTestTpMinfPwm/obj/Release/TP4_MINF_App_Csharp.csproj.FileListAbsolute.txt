@@ -1,0 +1,12 @@
+C:\Users\benschafrot\Downloads\MINF_SLO2_TP-main\MINF_SLO2_TP-main\TP4\AppTestTpMinfPwm\AppTestTpMinfPwm\bin\Release\Form1.resx
+C:\Users\benschafrot\Downloads\MINF_SLO2_TP-main\MINF_SLO2_TP-main\TP4\AppTestTpMinfPwm\AppTestTpMinfPwm\bin\Release\Application_POBJ_TP4_MINF.exe.config
+C:\Users\benschafrot\Downloads\MINF_SLO2_TP-main\MINF_SLO2_TP-main\TP4\AppTestTpMinfPwm\AppTestTpMinfPwm\bin\Release\Application_POBJ_TP4_MINF.exe
+C:\Users\benschafrot\Downloads\MINF_SLO2_TP-main\MINF_SLO2_TP-main\TP4\AppTestTpMinfPwm\AppTestTpMinfPwm\bin\Release\Application_POBJ_TP4_MINF.pdb
+C:\Users\benschafrot\Downloads\MINF_SLO2_TP-main\MINF_SLO2_TP-main\TP4\AppTestTpMinfPwm\AppTestTpMinfPwm\obj\Release\TP4_MINF_App_Csharp.csproj.AssemblyReference.cache
+C:\Users\benschafrot\Downloads\MINF_SLO2_TP-main\MINF_SLO2_TP-main\TP4\AppTestTpMinfPwm\AppTestTpMinfPwm\obj\Release\TP4_MINF_App_Csharp.csproj.SuggestedBindingRedirects.cache
+C:\Users\benschafrot\Downloads\MINF_SLO2_TP-main\MINF_SLO2_TP-main\TP4\AppTestTpMinfPwm\AppTestTpMinfPwm\obj\Release\AppCsTp2Pwm.Form1.resources
+C:\Users\benschafrot\Downloads\MINF_SLO2_TP-main\MINF_SLO2_TP-main\TP4\AppTestTpMinfPwm\AppTestTpMinfPwm\obj\Release\AppTestTpMinfPwm.Properties.Resources.resources
+C:\Users\benschafrot\Downloads\MINF_SLO2_TP-main\MINF_SLO2_TP-main\TP4\AppTestTpMinfPwm\AppTestTpMinfPwm\obj\Release\TP4_MINF_App_Csharp.csproj.GenerateResource.cache
+C:\Users\benschafrot\Downloads\MINF_SLO2_TP-main\MINF_SLO2_TP-main\TP4\AppTestTpMinfPwm\AppTestTpMinfPwm\obj\Release\TP4_MINF_App_Csharp.csproj.CoreCompileInputs.cache
+C:\Users\benschafrot\Downloads\MINF_SLO2_TP-main\MINF_SLO2_TP-main\TP4\AppTestTpMinfPwm\AppTestTpMinfPwm\obj\Release\Application_POBJ_TP4_MINF.exe
+C:\Users\benschafrot\Downloads\MINF_SLO2_TP-main\MINF_SLO2_TP-main\TP4\AppTestTpMinfPwm\AppTestTpMinfPwm\obj\Release\Application_POBJ_TP4_MINF.pdb
