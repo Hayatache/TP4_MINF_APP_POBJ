@@ -81,10 +81,41 @@ signal.Offset = Convert.ToInt16(Offset.Value);
 Le TP demande l’utilisation de :
 
 - `NumericUpDown`
-ou
-- `TrackBar`
 
 pour modifier ces paramètres.
+
+## Arrondi des valeurs
+
+```csharp
+private decimal RoundToStep(decimal value, decimal step)
+{
+    return Math.Round(value / step) * step;
+}
+```
+
+Cette fonction permet d’arrondir automatiquement une valeur selon un pas défini.
+
+Exemple :
+
+```csharp
+RoundToStep(537, 20)
+```
+
+Calcul :
+
+```text
+537 / 20 = 26.85
+Math.Round(26.85) = 27
+27 * 20 = 540
+```
+
+Résultat :
+
+```text
+540
+```
+
+Cela permet de garantir des valeurs propres et régulières avant l’envoi au PIC32.
 
 ---
 
